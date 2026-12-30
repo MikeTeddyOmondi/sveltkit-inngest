@@ -50,8 +50,7 @@
 	<aside class="sidebar">
 		<div class="sidebar-top">
 			<div class="brand">
-				<span class="logo-mark">L</span>
-				<span class="brand-name">LOCCI</span>
+				<img class="logo" src="/logo-dark.png" alt="Locci" width="893" height="295" />
 			</div>
 
 			<nav class="nav">
@@ -263,25 +262,9 @@
 		gap: 0.6rem;
 	}
 
-	.logo-mark {
-		width: 28px;
-		height: 28px;
-		background: var(--accent);
-		color: white;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		font-size: 0.85rem;
-		font-weight: 800;
-		border-radius: var(--radius);
-		flex-shrink: 0;
-	}
-
-	.brand-name {
-		font-size: 0.65rem;
-		font-weight: 700;
-		letter-spacing: 0.2em;
-		color: var(--ink-3);
+	.logo {
+		height: 24px;
+		width: auto;
 	}
 
 	.nav {

@@ -33,8 +33,7 @@
 	<div class="grid">
 		<div class="left-panel">
 			<div class="brand">
-				<span class="logo-mark">L</span>
-				<span class="brand-name">LOCCI</span>
+				<img class="logo" src="/logo-dark.png" alt="Locci" width="893" height="295" />
 			</div>
 
 			<div class="hero-text">
@@ -174,25 +173,9 @@
 		gap: 0.75rem;
 	}
 
-	.logo-mark {
-		width: 36px;
-		height: 36px;
-		background: var(--accent);
-		color: white;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		font-size: 1.1rem;
-		font-weight: 800;
-		border-radius: var(--radius);
-		flex-shrink: 0;
-	}
-
-	.brand-name {
-		font-size: 0.75rem;
-		font-weight: 700;
-		letter-spacing: 0.2em;
-		color: var(--paper-3);
+	.logo {
+		height: 32px;
+		width: auto;
 	}
 
 	.hero-text {
